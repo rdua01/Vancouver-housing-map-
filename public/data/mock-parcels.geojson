@@ -1,0 +1,115 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 1,
+        "lot_size_m2": 600,
+        "zoning": "RM-4",
+        "current_units": 1,
+        "pipe_age": 65,
+        "school_distance_m": 400,
+        "near_transit": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-123.1209, 49.2830],
+          [-123.1205, 49.2830],
+          [-123.1205, 49.2833],
+          [-123.1209, 49.2833],
+          [-123.1209, 49.2830]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 2,
+        "lot_size_m2": 1200,
+        "zoning": "RM-8",
+        "current_units": 4,
+        "pipe_age": 25,
+        "school_distance_m": 900,
+        "near_transit": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-123.1213, 49.2828],
+          [-123.1209, 49.2828],
+          [-123.1209, 49.2831],
+          [-123.1213, 49.2831],
+          [-123.1213, 49.2828]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 3,
+        "lot_size_m2": 800,
+        "zoning": "RM-6",
+        "current_units": 2,
+        "pipe_age": 40,
+        "school_distance_m": 600,
+        "near_transit": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-123.1201, 49.2826],
+          [-123.1197, 49.2826],
+          [-123.1197, 49.2829],
+          [-123.1201, 49.2829],
+          [-123.1201, 49.2826]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 4,
+        "lot_size_m2": 450,
+        "zoning": "RS-1",
+        "current_units": 1,
+        "pipe_age": 55,
+        "school_distance_m": 1200,
+        "near_transit": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-123.1217, 49.2825],
+          [-123.1214, 49.2825],
+          [-123.1214, 49.2827],
+          [-123.1217, 49.2827],
+          [-123.1217, 49.2825]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": 5,
+        "lot_size_m2": 1500,
+        "zoning": "RM-10",
+        "current_units": 6,
+        "pipe_age": 15,
+        "school_distance_m": 300,
+        "near_transit": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-123.1205, 49.2824],
+          [-123.1200, 49.2824],
+          [-123.1200, 49.2827],
+          [-123.1205, 49.2827],
+          [-123.1205, 49.2824]
+        ]]
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "school_id": "S1",
+        "name": "Downtown Elementary (mock)",
+        "capacity": 400,
+        "enrollment": 360
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-123.1198, 49.2830]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "school_id": "S2",
+        "name": "Westside Daycare (mock)",
+        "capacity": 80,
+        "enrollment": 75
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-123.1216, 49.2829]
+      }
+    }
+  ]
+}

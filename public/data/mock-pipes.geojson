@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "pipe_id": 101,
+        "system": "Water",
+        "diameter_mm": 300,
+        "age_years": 60,
+        "condition": "Poor"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-123.1215, 49.2834],
+          [-123.1207, 49.2834],
+          [-123.1199, 49.2834]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipe_id": 102,
+        "system": "Sewer",
+        "diameter_mm": 450,
+        "age_years": 25,
+        "condition": "Fair"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-123.1211, 49.2827],
+          [-123.1203, 49.2827],
+          [-123.1195, 49.2827]
+        ]
+      }
+    }
+  ]
+}
