@@ -4,29 +4,29 @@
     {
       "type": "Feature",
       "properties": {
-        "route_id": "R1",
-        "name": "Mock Bus Route 1",
-        "headway_min": 10
+        "id": "T1",
+        "type": "Route",
+        "name": "Mock Bus Line 1"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [-123.1220, 49.2832],
-          [-123.1210, 49.2829],
-          [-123.1200, 49.2826]
+          [-123.1205, 49.2830],
+          [-123.1190, 49.2828]
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "stop_id": "ST1",
+        "id": "T2",
         "type": "Stop",
-        "name": "Mock Transit Stop"
+        "name": "Mock Stop A"
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-123.1210, 49.2831]
+        "coordinates": [-123.1205, 49.2830]
       }
     }
   ]
